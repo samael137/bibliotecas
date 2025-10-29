@@ -1,0 +1,10 @@
+<p>libro-lista works!</p>
+<!-- CORREGIR ESTO: -->
+<p>hola, {{nombre}}</p>
+<ul>
+    <li *ngFor="let libro of libros">
+        <!-- ANTES: {{libro tirulo}} y {{libro autor }} -->
+        <!-- DESPUÉS: Usar punto para acceder a propiedades -->
+        <strong>{{libro.titulo}}</strong> - {{libro.autor}}
+    </li>
+</ul>
